@@ -11,10 +11,9 @@
 # 6.repaet until element is found or low>high.
 # 7.if not found return -1.
 
-
 #code
 def binary_search(arr,key):
-    low=0
+    low=0#
     high=len(arr)-1
     while low<=high:
         mid=(low+high)//2
