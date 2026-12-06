@@ -89,3 +89,20 @@ def max_vowels(s, k):
     return best
 
 print(max_vowels("abciiidef", 3))   # 3
+
+
+#find the maximum number of even numbers in any k neighbouring elements.
+def max_even(nums,k):
+    count=0
+    for num in nums[:k]:
+        if num%2==0:
+            count+=1
+    max_even=count
+    for i in range(k,len(nums)):
+        if nums[i]%2==0:
+            count+=1
+        if nums[i-k] %2==0:
+            count-=1
+        max_even=max(max_even,count)
+    return max_even
+print(max_even([2, 4, 1, 3, 6, 8, 10],4))
