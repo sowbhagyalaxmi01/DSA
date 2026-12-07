@@ -91,6 +91,7 @@ def max_vowels(s, k):
 print(max_vowels("abciiidef", 3))   # 3
 
 
+
 #find the maximum number of even numbers in any k neighbouring elements.
 def max_even(nums,k):
     count=0
