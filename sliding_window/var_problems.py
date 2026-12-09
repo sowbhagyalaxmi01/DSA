@@ -1,7 +1,5 @@
 #Minimum Size Subarray Sum
 # Given an array of positive integers nums and a target value, find the minimum length of a continuous subarray whose sum is greater than or equal to the target.
-
-
 class Solution:
     def minSubArrayLen(self, target: int, nums: list[int]) -> int:
 
