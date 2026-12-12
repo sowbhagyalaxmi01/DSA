@@ -80,5 +80,4 @@ class Solution:
                 count = 0
 
             maximum = max(maximum, count)
-
         return maximum
