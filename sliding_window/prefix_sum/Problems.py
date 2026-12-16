@@ -45,4 +45,4 @@ def long_subarr(arr,k):
     return res_max
 arr = list(map(int,input().split()))
 k=int(input())
-print(long_subarr(arr,k))g        
+print(long_subarr(arr,k))       
