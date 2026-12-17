@@ -43,6 +43,7 @@ def long_subarr(arr,k):
         if pref_sum not in pref_map:
             pref_map[pref_sum]=i
     return res_max
+
 arr = list(map(int,input().split()))
 k=int(input())
 print(long_subarr(arr,k))       
