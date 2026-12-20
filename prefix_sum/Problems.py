@@ -29,7 +29,6 @@ class Solution:
 
 
 # Longest subarray sum is k
-
 def long_subarr(arr,k):
     pref_sum =0
     res_max = 0
