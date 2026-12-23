@@ -1,6 +1,7 @@
 #A Stack is a linear data structure that follows the LIFO (Last In, First Out) principle.
 # It means the element inserted last will be removed first
 
+
 #Basic terminology
 # 1. TOP: Points to the topmost element of the stack.
 # 2. Push: Inserting an element.
