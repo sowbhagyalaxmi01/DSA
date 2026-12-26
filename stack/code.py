@@ -24,3 +24,32 @@ if len(stack) == 0:
     print("Stack is empty")
 else:
     print("Stack is not empty")
+
+
+#2 using oops
+class stack:
+    def _init_(self):
+        self.stack=[]
+        
+    def push(self,element):
+        self.stack.append(element)
+    
+    def pop(self):
+        if self.isEmpty():
+            return "stack is empty"
+        return self.stack.pop()
+    
+    def peek(self):
+        if self.isEmpty():
+            return "stack is empty"
+        return self.stack[-1]
+    
+    def isEmpty(self):
+        return len(self.stack)==0
+stk=stack()
+stk.push(10)
+stk.push(20)
+stk.push(30)
+print(stk.stack)
+stk.pop()
+print(stk.stack) 
